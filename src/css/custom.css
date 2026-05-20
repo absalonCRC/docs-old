@@ -94,3 +94,11 @@ figcaption {
   text-align: center;
   color: #7b7b7b;
 }
+
+.theme-doc-breadcrumbs,
+.theme-doc-markdown,
+.theme-doc-footer {
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+}
